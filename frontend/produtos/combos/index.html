@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADICIONAR PEDIDOS - COMBOS</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <img src="./Logotipo_para_hamburgueria_amarelo_e_vermelho_simples-removebg-preview.png" alt="Logo da Empresa" />
+    </div>
+    <div class="search-area">
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar" />
+        <button><i class="bi bi-search"></i></button>
+      </div>
+    </div>
+    <div class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="buttons">
+      <button class="btn red">ADICIONAR AO CARRINHO</button>
+      <button class="btn gray">FINALIZAR COMPRA</button>
+    </div>
+
+    <!-- Combos -->
+    <div class="item">
+      <img src="./combo1.png" alt="Combo 1" />
+      <div class="details">
+        <h2>COMBO 1</h2>
+        <p>1 X-Bacon, 1 Porção de batata frita, 1 Refrigerante</p>
+        <span class="price">30,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./combo2.png" alt="Combo 2" />
+      <div class="details">
+        <h2>COMBO 2</h2>
+        <p>1 Hambúrguer, 2 Porções de onion rings, 1 Milk Shake</p>
+        <span class="price">35,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./combo3.png" alt="Combo 3" />
+      <div class="details">
+        <h2>COMBO 3</h2>
+        <p>1 Hambúrguer, 2 Refrigerantes, 2 Porções de acompanhamento à escolha</p>
+        <span class="price">60,99</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./combo4.png" alt="Combo 4" />
+      <div class="details">
+        <h2>COMBO 4</h2>
+        <p>2 Hot Dogs, 2 Porções de acompanhamento, 2 Refrigerantes</p>
+        <span class="price">45,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./combo5.png" alt="Combo 5" />
+      <div class="details">
+        <h2>COMBO 5</h2>
+        <p>1 Hot Dog, 1 Porção de batata frita, 1 Suco de laranja</p>
+        <span class="price">29,90</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./combo6.png" alt="Combo 6" />
+      <div class="details">
+        <h2>COMBO 6</h2>
+        <p>1 Hambúrguer de frango, 1 Porção de batata frita, 2 Hot Dogs (Frango, Carne e Misto)</p>
+        <span class="price">50,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

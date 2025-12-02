@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Auto Truck</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Topo -->
+  <header class="topbar">
+    <img src="Logotipo_para_hamburgueria_amarelo_e_vermelho_simples-removebg-preview.png" alt="logo">
+    <div class="menu-icon" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Menu lateral (placeholder) -->
+  <nav class="sidebar" id="sidebar">
+  </nav>
+
+  <!-- Container principal centralizado -->
+  <main class="main-container">
+    <!-- Seção de pesquisa -->
+    <section class="search-section">
+      <h1>INÍCIO</h1>
+      <div class="search-box">
+        <input type="text" placeholder="Pesquisar" />
+        <button><i class="fas fa-search"></i></button>
+      </div>
+    </section>
+
+    <!-- Botões de navegação -->
+    <section class="menu-buttons">
+      <button><i class="fas fa-hotdog"></i> HOT DOG</button>
+      <button><i class="fas fa-glass-martini-alt"></i> BEBIDAS</button>
+      <button><i class="fas fa-hamburger"></i> HAMBURGUERS</button>
+      <button><i class="fas fa-utensils"></i> ACOMPANHAMENTOS</button>
+      <button><i class="fas fa-fire"></i> COMBOS</button>
+    </section>
+
+    <!-- Carrossel de imagens -->
+    <section class="carousel">
+      <button class="carousel-btn prev" id="prevBtn">&lt;</button>
+      <div class="slides-container">
+        <div class="slides" id="slides">
+          <img src="./hamburgueimg.jpg" alt="Hamburguer" />
+          <img src="./cachorroquente img1.jpg" alt="Hot Dog" />
+          <img src="./combo2.jpg" alt="combo2">
+          <img src="./batata-frita-na-airfryer-capa.webp" alt="batata">
+          <img src="./chocolate-milkshake-with-icecream-scaled.jpg" alt="milk">
+        </div>
+      </div>
+      <button class="carousel-btn next" id="nextBtn">&gt;</button>
+      <div class="dots" id="dots"></div>
+    </section>
+  </main>
+
+</body>
+</html>
+
+

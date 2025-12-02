@@ -1,0 +1,20 @@
+.products-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #121212;
+  padding: 20px;
+  color: white;
+  border-radius: 8px;
+}
+
+.products-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #ccc;
+}
+

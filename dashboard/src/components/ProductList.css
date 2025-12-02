@@ -1,0 +1,93 @@
+.product-list {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.products-table thead {
+  background-color: #2e2e2e;
+}
+
+.products-table th {
+  padding: 1rem;
+  text-align: left;
+  color: #EEDF7A;
+  font-weight: 600;
+  border-bottom: 2px solid #333;
+}
+
+.products-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #333;
+  color: #ffffff;
+}
+
+.products-table tbody tr:hover {
+  background-color: #2a2a2a;
+}
+
+.description-cell {
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.image-link {
+  color: #A04747;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.image-link:hover {
+  color: #833939;
+  text-decoration: underline;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-button,
+.delete-button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.edit-button {
+  background-color: #4a90e2;
+  color: #ffffff;
+}
+
+.edit-button:hover {
+  background-color: #357abd;
+}
+
+.delete-button {
+  background-color: #e74c3c;
+  color: #ffffff;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #ccc;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+}
+

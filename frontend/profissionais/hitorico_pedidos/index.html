@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Truck - Histórico de Pedidos</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo-area">
+        <!-- Substitua o link abaixo pela URL do seu logo -->
+        <img src="./Logotipo_para_hamburgueria_amarelo_e_vermelho_simples-removebg-preview.png" alt="Logo Auto Truck" class="logo-img" />
+        <span class="logo-text">AUTO TRUCK</span>
+      </div>
+      <nav class="nav-buttons">
+        <button><i class="fas fa-sort-amount-up"></i> Ordem</button>
+        <button><i class="fas fa-clock"></i> Últimas 24h</button>
+        <button><i class="fas fa-history"></i> Mais antigos</button>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <h1>Histórico de pedidos</h1>
+      <div class="orders">
+        <div class="order-card">
+          <img src="./hotdog_tradi.png" alt="Pedido 1" />
+          <div class="order-info">
+            <p><strong>PEDIDO #ID1</strong></p>
+            <p>R$ 21,90</p>
+          </div>
+          <button class="status-btn">STATUS</button>
+        </div>
+
+        <div class="order-card">
+          <img src="./hotdog_tradi.png" alt="Pedido 2" />
+          <div class="order-info">
+            <p><strong>PEDIDO #ID2</strong></p>
+            <p>R$ 21,90</p>
+          </div>
+          <button class="status-btn">STATUS</button>
+        </div>
+
+        <div class="order-card">
+          <img src="hotdog_tradi.png" alt="Pedido 3" />
+          <div class="order-info">
+            <p><strong>PEDIDO #ID3</strong></p>
+            <p>R$ 21,90</p>
+          </div>
+          <button class="status-btn">STATUS</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

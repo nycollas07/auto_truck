@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADICIONAR PEDIDOS - BEBIDAS</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <img src="./Logotipo_para_hamburgueria_amarelo_e_vermelho_simples-removebg-preview.png" alt="Logo da Empresa" />
+    </div>
+    <div class="search-area">
+     <div class="search-bar">
+  <input type="text" placeholder="Pesquisar" />
+  <button><i class="bi bi-search"></i></button>
+</div>
+
+    </div>
+    <div class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="buttons">
+      <button class="btn red">ADICIONAR AO CARRINHO</button>
+      <button class="btn gray">FINALIZAR COMPRA</button>
+    </div>
+
+    <!-- Bebidas -->
+    <div class="item">
+      <img src="./coca cola.png" alt="Coca-Cola" />
+      <div class="details">
+        <h2>Coca-Cola</h2>
+        <p>Lata de 350ml</p>
+        <span class="price">5,99</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./guarana.webp" alt="Guaraná" />
+      <div class="details">
+        <h2>Guaraná</h2>
+        <p>Lata de 350ml</p>
+        <span class="price">5,99</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>1</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./fanta.jpg" alt="Fanta" />
+      <div class="details">
+        <h2>Fanta</h2>
+        <p>Lata de 350ml</p>
+        <span class="price">4,39</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./h2o.png" alt="H2O" />
+      <div class="details">
+        <h2>H2O</h2>
+        <p>Garrafa de 500ml</p>
+        <span class="price">7,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./suco de laranja.jpg" alt="Suco de Laranja" />
+      <div class="details">
+        <h2>Suco de Laranja natural</h2>
+        <p>Copo de 500ml</p>
+        <span class="price">13,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./agua_mineral.png" alt="Água mineral" />
+      <div class="details">
+        <h2>Água mineral</h2>
+        <p>Garrafa de 510ml</p>
+        <span class="price">3,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Truck - Confirmar Pedido</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <div class="logo-area">
+        <!-- Substitua o link abaixo pela URL do seu logo -->
+        <img src="./Logotipo_para_hamburgueria_amarelo_e_vermelho_simples-removebg-preview.png" alt="Logo Auto Truck" class="logo-img" />
+        <span class="logo-text"></span>
+      </div>
+      <i class="fas fa-bars menu-icon"></i>
+    </header>
+
+    <main>
+      <h1>Confirmar pedido</h1>
+
+      <section class="payment-section">
+        <i class="fas fa-wallet"></i>
+        <span>Pagamento</span>
+      </section>
+
+      <section class="order-info">
+        <label for="address"><strong>Endereço:</strong></label>
+        <input type="text" id="address" placeholder="Digite seu endereço" />
+        <p><strong>Valor:</strong> R$ 15,90</p>
+        <p><strong>Pedido para retirada em:</strong> 11 min</p>
+      </section>
+
+      <section class="order-summary">
+        <h2>PEDIDO: Nº 001</h2>
+        <p><strong>X-Bacon</strong></p>
+        <p>Hambúrguer, Presunto, Muçarela ou Cheddar, Salada e Bacon</p>
+        <p><strong>Valor:</strong> R$ 15,90</p>
+      </section>
+
+      <div class="buttons">
+        <button id="confirmBtn">Confirmar</button>
+        <button id="paymentBtn">Pagamentos</button>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

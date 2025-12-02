@@ -1,0 +1,99 @@
+.order-list {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table thead {
+  background-color: #2e2e2e;
+}
+
+.orders-table th {
+  padding: 1rem;
+  text-align: left;
+  color: #EEDF7A;
+  font-weight: 600;
+  border-bottom: 2px solid #333;
+}
+
+.orders-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #333;
+  color: #ffffff;
+}
+
+.orders-table tbody tr:hover {
+  background-color: #2a2a2a;
+}
+
+.items-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.item-tag {
+  background-color: #333;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #121212;
+}
+
+.status-select {
+  padding: 6px 12px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  background-color: #121212;
+  color: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: #A04747;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #ccc;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.delete-button {
+  padding: 6px 12px;
+  background-color: #e74c3c;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+}
+

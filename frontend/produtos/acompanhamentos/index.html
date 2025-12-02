@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADICIONAR PEDIDOS - ACOMPANHAMENTOS</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <img src="./Logotipo_para_hamburgueria_amarelo_e_vermelho_simples-removebg-preview.png" alt="Logo da Empresa" />
+    </div>
+    <div class="search-area">
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar" />
+        <button><i class="bi bi-search"></i></button>
+      </div>
+    </div>
+    <div class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="buttons">
+      <button class="btn red">ADICIONAR AO CARRINHO</button>
+      <button class="btn gray">FINALIZAR COMPRA</button>
+    </div>
+
+    <!-- Acompanhamentos -->
+    <div class="item">
+      <img src="./batatafrita.png" alt="Batata Frita" />
+      <div class="details">
+        <h2>Batata Frita</h2>
+        <p>Porção média com molho especial</p>
+        <span class="price">9,90</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./aneisdecebola.png" alt="Anéis de Cebola" />
+      <div class="details">
+        <h2>Anéis de Cebola</h2>
+        <p>Porção crocante com 10 unidades</p>
+        <span class="price">11,50</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./nuggets.png" alt="Nuggets" />
+      <div class="details">
+        <h2>Nuggets</h2>
+        <p>Porção com 8 unidades e molho barbecue</p>
+        <span class="price">12,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./batata-bacon.png" alt="Batata com Cheddar e Bacon" />
+      <div class="details">
+        <h2>Batata Cheddar & Bacon</h2>
+        <p>Batata frita coberta com cheddar cremoso e bacon crocante</p>
+        <span class="price">14,90</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./salada.png" alt="Salada Simples" />
+      <div class="details">
+        <h2>Salada Simples</h2>
+        <p>Alface, tomate, cenoura e molho da casa</p>
+        <span class="price">7,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./farofa_especial.png" alt="Farofa Especial" />
+      <div class="details">
+        <h2>Farofa Especial</h2>
+        <p>Farofa crocante com bacon e cebola caramelizada</p>
+        <span class="price">6,50</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

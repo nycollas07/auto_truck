@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADICIONAR PEDIDOS - HOT DOGS</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <img src="./Logotipo_para_hamburgueria_amarelo_e_vermelho_simples-removebg-preview.png" alt="Logo da Empresa" />
+    </div>
+    <div class="search-area">
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar" />
+        <button><i class="bi bi-search"></i></button>
+      </div>
+    </div>
+    <div class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="buttons">
+      <button class="btn red">ADICIONAR AO CARRINHO</button>
+      <button class="btn gray">FINALIZAR COMPRA</button>
+    </div>
+
+    <!-- Hot Dogs -->
+    <div class="item">
+      <img src="./hotdog_tradi.png" alt="Hot Dog Tradicional" />
+      <div class="details">
+        <h2>HOT DOG TRADICIONAL</h2>
+        <p>Pão seda, Salsicha, Queijo e Molho da casa.</p>
+        <span class="price">13,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./hotdog_frango.png" alt="Hot Dog de Frango" />
+      <div class="details">
+        <h2>HOT DOG DE FRANGO</h2>
+        <p>Pão seda, Frango, Salsicha, Milho, Ervilha, Batata palha, Tomate cereja e Queijo ralado.</p>
+        <span class="price">13,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./hotdog_carne.png" alt="Hot Dog de Carne" />
+      <div class="details">
+        <h2>HOT DOG DE CARNE</h2>
+        <p>Pão seda, Carne moída, Salsicha, Milho, Ervilha, Batata palha, Tomate cereja e Queijo ralado.</p>
+        <span class="price">13,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./hotdog_misto.png" alt="Hot Dog Misto" />
+      <div class="details">
+        <h2>HOT DOG MISTO</h2>
+        <p>Pão seda, Carne moída, Frango, Salsicha, Milho, Ervilha, Batata palha, Tomate cereja e Queijo ralado.</p>
+        <span class="price">23,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./hotdog_carnedesol.png" alt="Hot Dog Carne de Sol" />
+      <div class="details">
+        <h2>HOT DOG DE CARNE DE SOL</h2>
+        <p>Pão seda, Dog de Sol Sanchinho, Milho, Ervilha, Batata palha, Tomate cereja e Queijo ralado.</p>
+        <span class="price">25,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="./hotdor_frango-bacon.png" alt="Hot Dog Frango com Bacon" />
+      <div class="details">
+        <h2>HOT DOG FRANGO C/BACON</h2>
+        <p>Pão seda, Frango, Bacon, Salsicha, Milho, Ervilha, Batata palha, Tomate cereja e Queijo ralado.</p>
+        <span class="price">21,00</span>
+      </div>
+      <div class="quantity">
+        <button onclick="decrease(this)">-</button>
+        <span>0</span>
+        <button onclick="increase(this)">+</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
